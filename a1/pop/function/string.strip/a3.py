@@ -1,0 +1,35 @@
+"""
+title:
+example for string function (strip)
+"""
+
+x=" ab "
+
+print(x)
+
+print(len(x))
+
+print(x.lstrip(' '))
+
+print(len(x.lstrip(' ')))
+
+print(x.rstrip(' '))
+
+print(len(x.rstrip(' ')))
+
+print(x.strip(' '))
+
+print(len(x.strip(' ')))
+
+'''
+output:
+------
+ ab 
+4
+ab 
+3
+ ab
+3
+ab
+2
+'''
